@@ -1,4 +1,4 @@
-## dwm - dynamic window manager - bread's build
+## dwm - dynamic window manager - My build
 
 a great way to test build changes without refreshing/restarting your running WM is with [Xephyr](https://wiki.archlinux.org/title/Xephyr), a nested X server that runs as an application.
 
